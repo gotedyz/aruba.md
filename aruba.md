@@ -4,7 +4,7 @@
 
 
 
-###FASE 0: Preparativos (Lo que necesitas)
+### FASE 0: Preparativos (Lo que necesitas)
 
 1.  **Software de Servidor TFTP:** Descarga **Tftpd64** (es gratis, ligero y estándar).
 2.  **El archivo de Firmware:**
@@ -16,7 +16,7 @@
 
 
 
-###FASE 1: Diagrama de Conexión y Red
+### FASE 1: Diagrama de Conexión y Red
 
 Para evitar problemas con la red corporativa, haremos esto de forma **local y aislada**.
 
@@ -54,7 +54,7 @@ Necesitamos que tu laptop y el switch estén en el mismo rango para que "se vean
 
 
 
-###FASE 2: El Backup (Seguro de Vida)
+### FASE 2: El Backup (Seguro de Vida)
 
 Antes de tocar nada, guardamos la configuración actual.
 
@@ -76,7 +76,7 @@ copy startup-config tftp 192.168.1.10 backup_config.cfg
 
 
 
-###FASE 3: La Actualización (Paso a Paso)
+### FASE 3: La Actualización (Paso a Paso)
 
 El switch tiene dos particiones: **Primary** (donde estás ahora) y **Secondary**.
 **Estrategia:** Actualizaremos la **Secondary Image**.
@@ -106,7 +106,7 @@ El switch tiene dos particiones: **Primary** (donde estás ahora) y **Secondary*
 
 
 
-###FASE 4: Reinicio y Validación
+### FASE 4: Reinicio y Validación
 
 Ahora le diremos al switch que arranque desde la partición nueva (Secondary).
 
@@ -127,7 +127,7 @@ Ahora le diremos al switch que arranque desde la partición nueva (Secondary).
 
 
 
-###FASE 5: Solución del SFP (El Gran Final)
+### FASE 5: Solución del SFP (El Gran Final)
 
 Ahora que tienes el sistema nuevo, vamos a hacer que reconozca tu transceptor del puerto 27.
 
