@@ -1,4 +1,4 @@
-#Guía Maestra de Actualización: Aruba 2530 (AOS-S)
+# Guía Maestra de Actualización: Aruba 2530 (AOS-S)
 
 **Objetivo:** Actualizar el firmware de la versión `YA.16.06` a la `YA.16.11` (o superior) para solucionar problemas de compatibilidad con transceptores SFP.
 
